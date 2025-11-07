@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Cuidados y Prevención - Adopta y Cuida</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cabecera.css">
+    <link rel="stylesheet" href="../css/pie.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"> 
+
+<style>
+    /* ESTILOS DE BASE Y TIPOGRAFÍA */
+    body {
+        font-family: 'Poppins', sans-serif;
+        line-height: 1.6;
+        color: #333333;
+        margin: 0;
+        padding: 0;
+        background-color: #F4F4F9;
+    }
+    h1 {color: #007bff;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 2.5em;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 10px;
+    width: 80%;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    }
+    h2, h3 {
+        font-family: 'Montserrat', sans-serif;
+        color: #2c3e50;
+        margin-top: 0;
+    }
+    h2 {
+        font-size: 2em;
+        border-bottom: 3px solid #E74C3C; 
+        padding-bottom: 15px;
+        margin-bottom: 30px;
+    }
+    p, ul, table {
+        margin-bottom: 25px; 
+    }
+    
+    li {
+        line-height: 1.8;
+    }
+    .contenido-principal {
+        display: flex;
+        gap: 30px;
+        padding: 40px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        background-color: #FFFFFF;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    }
+    .nav-links-guia {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    .nav-links-guia a {
+        text-decoration: none;
+        color: #E74C3C;
+        font-weight: 600;
+        padding: 10px 20px;
+        border: 2px solid #E74C3C;
+        border-radius: 25px;
+        transition: all 0.3s ease;
+        background-color: #FFFFFF;
+    }
+
+    .nav-links-guia a:hover {
+        background-color: #E74C3C;
+        color: #FFFFFF;
+        box-shadow: 0 4px 8px rgba(231, 76, 60, 0.3);
+    }
+    .nav-links-guia a.active {
+        background-color: #E74C3C;
+        color: #FFFFFF;
+        border-color: #E74C3C;
+    }
+    /* SIDEBAR Y CAJAS LATERALES */
+    .sidebar {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        min-width: 250px;
+        position: sticky; 
+        top: 20px; 
+        align-self: flex-start;
+    }
+
+    .sidebar-box {
+        background-color: #ECF0F1;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        height: fit-content;
+    }
+    /* CONTENIDO Y TABLAS */
+    .seccion-animal {
+        display: none; 
+    }
+    .imagen-encabezado {
+        display: block;
+        width: 60%;
+        height: 60%;
+        max-height: 500px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 25px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 25px;
+    }
+    th, td {
+        border: 1px solid #DDDDDD;
+        padding: 12px;
+        text-align: left;
+    }
+    th {
+        background-color: #E74C3C;
+        color: #fff;
+    }
+    tr:nth-child(even) {
+        background-color: #F9F9F9;
+    }
+</style>
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>🐾 Adopta y Cuida</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="adopciones.html">Adopciones</a></li>
+                <li><a href="guia de adopcion.html">Guía de<br>Adopción</a></li>
+                <li><a href="cuidado y prevencion.html">Guía de Cuidados<br>y Prevención</a></li> 
+            </ul>
+            <a href="quiero adoptar.html" class="btn-header">¡SUMA TU ACCIÓN!</a>
+        </nav>
+    </header>
+
+    <main class="contenido-principal">
+        
+        <div class="guia-content">
+
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h1>🐾 GUÍA DE CUIDADOS Y PREVENCIÓN DE MASCOTAS</h1>
+                <p>Consejos esenciales para el bienestar de perros, gatos, aves y peces.</p>
+            </div>
+            
+            <nav style="text-align: center; margin-bottom: 30px;">
+                <ul class="nav-links-guia" style="list-style: none; padding: 0;">
+                    <li style="display: inline; margin: 0 10px;"><a href="#perros" class="enlace-seccion" data-seccion="perros">🐶 Perros</a></li>
+                    <li style="display: inline; margin: 0 10px;"><a href="#gatos" class="enlace-seccion" data-seccion="gatos">🐱 Gatos</a></li>
+                    <li style="display: inline; margin: 0 10px;"><a href="#aves" class="enlace-seccion" data-seccion="aves">🐦 Aves</a></li>
+                    <li style="display: inline; margin: 0 10px;"><a href="#peces" class="enlace-seccion" data-seccion="peces">🐠 Peces</a></li>
+                </ul>
+            </nav>
+            
+            <section id="perros" class="seccion-animal">
+                <h2>🐶 Perros</h2>
+                <img src="../imagenes/cuidado de perros.png" alt="Imagen descriptiva de perros y cachorros" class="imagen-encabezado">
+                
+                <article id="perros-alimentacion">
+                    <h3>🍽 Alimentación Saludable</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tamaño</th>
+                                <th>Recomendaciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeños (≤10 kg)</td>
+                                <td>Metabolismo rápido. Necesitan alimento energético en porciones pequeñas. Comidas 3–4 veces al día en cachorros, 2 en adultos. Evita huesos cocidos, chocolate, cebolla, uvas y alimentos grasos. Siempre ofrecer agua fresca.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianos (10–25 kg)</td>
+                                <td>Dieta equilibrada con proteínas, grasas y carbohidratos. 2 comidas al día. Evitar sobrepeso. Puedes ofrecer zanahorias crudas como snack saludable.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes (≥25 kg)</td>
+                                <td>Requieren nutrientes para articulaciones (glucosamina). 2 comidas al día. Evitar ejercicio tras comer para prevenir torsión gástrica. Usa croquetas de buena calidad según edad y tamaño.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </article>
+
+                <article id="perros-salud">
+                    <h3>💉 Vacunación y Desparasitación</h3>
+                    <ul>
+                        <li>Vacunas esenciales: parvovirus, moquillo, hepatitis, leptospirosis, rabia.</li>
+                        <li>Desparasitación interna cada **3 meses**; externa según exposición (pulgas, garrapatas).</li>
+                        <li>Dosis ajustadas al peso y tamaño del perro.</li>
+                        <li>Limpia sus platos diariamente.</li>
+                        <li>Revisa sus patas después de paseos para evitar espinas o heridas.</li>
+                        <li>Mantén su calendario de vacunas y desparasitación al día.</li>
+                        <li>Visitas veterinarias **anuales** para chequeos generales.</li>
+                    </ul>
+                </article>
+
+                <article id="perros-reproduccion">
+                    <h3>✂️ Esterilización y Control Reproductivo</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tamaño</th>
+                                <th>Edad recomendada</th>
+                                <th>Beneficios</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeños</td>
+                                <td>5–6 meses</td>
+                                <td>Recuperación rápida, prevención de tumores y embarazos no deseados.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianos</td>
+                                <td>6–8 meses</td>
+                                <td>Mejora del comportamiento, prevención de enfermedades reproductivas.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes</td>
+                                <td>9–12 meses</td>
+                                <td>Evita problemas óseos, reduce hiperplasia prostática y piometra.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Separar sexos si no están esterilizados.</li>
+                        <li>Supervisar durante el celo.</li>
+                        <li>Anticonceptivos solo bajo control veterinario.</li>
+                    </ul>
+                </article>
+                
+                <article id="perros-bienestar">
+                    <h3>🧸 Bienestar y Juegos</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tamaño</th>
+                                <th>Actividades recomendadas</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeños</td>
+                                <td>Juegos en interiores, juguetes pequeños, caminatas cortas.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianos</td>
+                                <td>Paseos diarios, juguetes interactivos, juegos de búsqueda.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes</td>
+                                <td>Ejercicio intenso: correr, nadar, juegos de fuerza. Espacio amplio.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Juguetes tipo kong con comida dentro estimulan su mente.</li>
+                        <li>Paseos diarios de al menos **30 minutos** para perros medianos y grandes.</li>
+                        <li>Proporciónale una cama cómoda en un lugar tranquilo.</li>
+                        <li>Socialización con otros perros y humanos.</li>
+                        <li>Estimulación mental con juguetes y entrenamiento.</li>
+                    </ul>
+                </article>
+
+                <div class="video-container">
+                    <h4>Video sobre Cuidados para Perros</h4>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/9dDemBxxulo?si=AYFn9ahySEtaOSho" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <hr>
+            </section>
+
+            <section id="gatos" class="seccion-animal">
+                <h2>🐱 Gatos</h2>
+                <img src="../imagenes/cuidado de gatos.jpg" alt="Imagen descriptiva de gatos y gatitos" class="imagen-encabezado">
+
+                <article id="gatos-alimentacion">
+                    <h3>🍽 Alimentación Saludable</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tamaño</th>
+                                <th>Recomendaciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeños (≤3 kg)</td>
+                                <td>Porciones pequeñas y frecuentes. Ideal para gatitos o razas miniatura.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianos (3–5 kg)</td>
+                                <td>Dieta estándar. Controlar peso si están esterilizados.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes (≥5 kg)</td>
+                                <td>Dieta baja en calorías si hay tendencia a obesidad. Vigilar articulaciones.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Ofrece alimento seco y húmedo alternado.</li>
+                        <li>Puedes usar hierba gatera (catnip) como estímulo ocasional.</li>
+                        <li>No les des **leche, pescado crudo ni embutidos**.</li>
+                        <li>Agua limpia siempre disponible, preferiblemente en fuentes.</li>
+                    </ul>
+                </article>
+
+                <article id="gatos-salud">
+                    <h3>💉 Vacunación y Desparasitación</h3>
+                    <ul>
+                        <li>Vacunas esenciales: **triple felina** (panleucopenia, rinotraqueitis, calicivirus) y rabia.</li>
+                        <li>Desparasitación interna cada **3–4 meses**, incluso si no salen.</li>
+                        <li>Limpia su arenero todos los días.</li>
+                        <li>Cepilla su pelaje regularmente, especialmente si es largo.</li>
+                        <li>Controla su peso tras la esterilización.</li>
+                        <li>Control veterinario **anual**.</li>
+                    </ul>
+                </article>
+
+                <article id="gatos-reproduccion">
+                    <h3>✂️ Esterilización y Control Reproductivo</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tamaño</th>
+                                <th>Edad recomendada</th>
+                                <th>Beneficios</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeños</td>
+                                <td>4–5 meses</td>
+                                <td>Evita embarazos tempranos, recuperación rápida.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianos</td>
+                                <td>5–6 meses</td>
+                                <td>Previene marcaje, maullidos intensos, fugas.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes</td>
+                                <td>6–8 meses</td>
+                                <td>Reduce agresividad, evita peleas por territorio.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Gatas en celo pueden entrar cada 2–3 semanas.</li>
+                        <li>Machos no esterilizados tienden a marcar y vagar.</li>
+                        <li>Separar sexos si no están esterilizados.</li>
+                    </ul>
+                </article>
+                
+                <article id="gatos-bienestar">
+                    <h3>🧸 Bienestar y Juegos</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tamaño</th>
+                                <th>Actividades recomendadas</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeños</td>
+                                <td>Juguetes livianos, túneles, rascadores bajos.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianos</td>
+                                <td>Juegos de caza, rascadores medianos, interacción humana.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes</td>
+                                <td>Espacios amplios, estructuras altas, juguetes resistentes.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Instala rascadores y estanterías para trepar.</li>
+                        <li>Juega con cañas, pelotas y túneles al menos **15 minutos al día**.</li>
+                        <li>Respeta sus momentos de descanso y privacidad.</li>
+                        <li>Tiempo de juego diario fortalece el vínculo humano-gato.</li>
+                        <li>Espacios verticales para trepar y observar.</li>
+                    </ul>
+                </article>
+
+                <div class="video-container">
+                    <h4>Video sobre Cuidados para Gatos</h4>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/onzVn6d7jEY?si=TZKAindoIKOJvR-2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <hr>
+            </section>
+            
+            <section id="aves" class="seccion-animal">
+                <h2>🐦 Aves</h2>
+                <img src="../imagenes/cuidado aves.jpg" alt="Imagen descriptiva de aves y pájaros" class="imagen-encabezado">
+
+                <article id="aves-alimentacion">
+                    <h3>🍽 Alimentación Saludable</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tipo</th>
+                                <th>Recomendaciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeñas (canarios, periquitos)</td>
+                                <td>Semillas, frutas y verduras picadas. Evitar sobrealimentación.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianas (agapornis, ninfas)</td>
+                                <td>Pellets, frutas variadas, suplementos de calcio.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes (loros, guacamayos)</td>
+                                <td>Dieta rica en frutas, verduras, pellets especializados. Necesitan más variedad.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Frutas seguras: manzana, pera, papaya (sin semillas).</li>
+                        <li>Verduras: espinaca, zanahoria, brócoli en trozos pequeños.</li>
+                        <li>Nunca les des **aguacate, chocolate, cafeína** ni alimentos salados.</li>
+                        <li>Agua limpia y fresca todos los días.</li>
+                    </ul>
+                </article>
+
+                <article id="aves-salud">
+                    <h3>💉 Control de Salud</h3>
+                    <ul>
+                        <li>Pequeñas: higiene del entorno es clave.</li>
+                        <li>Medianas y grandes: pueden requerir vacunas (**psitacosis**) y desparasitación periódica.</li>
+                        <li>Tamaño influye en tipo de jaula y espacio necesario.</li>
+                        <li>Limpia la jaula cada 2–3 días.</li>
+                        <li>Cambia el agua diariamente.</li>
+                        <li>Observa si hay plumas caídas en exceso o cambios de comportamiento.</li>
+                    </ul>
+                </article>
+                
+                <article id="aves-reproduccion">
+                    <h3>✂️ Control Reproductivo</h3>
+                    <ul>
+                        <li>No se realiza quirúrgicamente.</li>
+                        <li>Control hormonal solo en casos extremos.</li>
+                        <li>Manejo ambiental: reducir luz, retirar nidos, evitar contacto físico excesivo.</li>
+                        <li>Separar sexos si no se desea reproducción.</li>
+                    </ul>
+                </article>
+
+                <article id="aves-bienestar">
+                    <h3>🧸 Bienestar y Juegos</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tamaño</th>
+                                <th>Actividades recomendadas</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeñas</td>
+                                <td>Columpios, espejos, campanas. Tiempo fuera de la jaula supervisado.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianas</td>
+                                <td>Juguetes interactivos, cuerdas, interacción humana.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes</td>
+                                <td>Juegos complejos, entrenamiento con refuerzo positivo, tiempo libre diario.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Juguetes variados: campanas, columpios, cuerdas.</li>
+                        <li>Tiempo fuera de la jaula en un ambiente seguro.</li>
+                        <li>Habla con ellos para estimular su socialización.</li>
+                        <li>Interacción diaria para evitar estrés y aburrimiento.</li>
+                    </ul>
+                </article>
+
+                <div class="video-container">
+                    <h4>Video sobre Cuidados para Aves</h4>
+                   <iframe width="560" height="315" src="https://www.youtube.com/embed/sTQ6cCPDXTM?si=kPQsLdL5RL647r3S" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+                <hr>
+            </section>
+            
+            <section id="peces" class="seccion-animal">
+                <h2>🐠 Peces</h2>
+                <img src="../imagenes/cuidado de pesces.jpg" alt="Imagen descriptiva de peces y acuarios" class="imagen-encabezado">
+
+                <article id="peces-alimentacion">
+                    <h3>🍽 Alimentación Saludable</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tipo</th>
+                                <th>Recomendaciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeños (guppies, neones)</td>
+                                <td>Escamas finas, alimentación 1–2 veces al día. No sobrealimentar.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianos (betta, goldfish)</td>
+                                <td>Pellets, alimento vivo ocasional. Controlar temperatura del agua.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes (cíclidos, koi)</td>
+                                <td>Dieta variada: pellets grandes, vegetales, proteína. Necesitan más espacio.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Alimenta 1–2 veces al día, solo lo que puedan comer en **2 minutos**.</li>
+                        <li>Puedes ofrecer alimento vivo ocasionalmente (larvas, artemia).</li>
+                        <li>No sobrealimentes: causa enfermedades y ensucia el agua.</li>
+                        <li>Retirar restos para evitar contaminación del agua.</li>
+                    </ul>
+                </article>
+
+                <article id="peces-salud">
+                    <h3>💉 Control de Salud</h3>
+                    <ul>
+                        <li>No se vacunan.</li>
+                        <li>Desparasitación con productos específicos si hay síntomas.</li>
+                        <li>Cambia parte del agua cada semana (**20–30%**).</li>
+                        <li>Controla temperatura, pH y nitritos con kits.</li>
+                        <li>Limpia el filtro regularmente sin eliminar bacterias beneficiosas.</li>
+                        <li>Control riguroso del agua: **pH, temperatura, nitritos**.</li>
+                    </ul>
+                </article>
+                
+                <article id="peces-reproduccion">
+                    <h3>✂️ Control Reproductivo</h3>
+                    <ul>
+                        <li>No se realiza esterilización.</li>
+                        <li>Separación de sexos o especies no reproductivas.</li>
+                        <li>Control ambiental: evitar condiciones óptimas de reproducción.</li>
+                    </ul>
+                </article>
+
+                <article id="peces-bienestar">
+                    <h3>🧸 Bienestar y Juegos</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tamaño</th>
+                                <th>Actividades recomendadas</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Pequeños</td>
+                                <td>Plantas flotantes, escondites, cambios de decoración.</td>
+                            </tr>
+                            <tr>
+                                <td>Medianos</td>
+                                <td>Cuevas, corrientes suaves, interacción con otros peces.</td>
+                            </tr>
+                            <tr>
+                                <td>Grandes</td>
+                                <td>Acuarios amplios, zonas de exploración, iluminación controlada.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <ul>
+                        <li>Decora el acuario con plantas, cuevas y zonas de sombra.</li>
+                        <li>Usa iluminación suave y controlada.</li>
+                        <li>Evita mezclar especies agresivas o incompatibles.</li>
+                        <li>Decoración del acuario estimula comportamiento natural.</li>
+                    </ul>
+                </article>
+
+                <div class="video-container">
+                    <h4>Video sobre Cuidados para Peces</h4>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/iAPZgVtUNnU?si=7OYEUQJGhPHiEvZL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </section>
+            
+        </div> <aside class="sidebar" id="recursos-sidebar">
+            <div class="sidebar-box">
+                <h3>✂️ Campañas de Esterilización</h3>
+                <p>Consulta los próximos eventos y jornadas gratuitas o de bajo costo en tu zona para control reproductivo de perros y gatos.</p>
+                <ul>
+                    <li>Próximo Evento Confirmado:
+Jornada de Esterilización a Costo Social
+[FECHA]: ¡Por confirmar! (Generalmente un fin de semana de noviembre de 2025)
+[LUGAR]: ¡Por confirmar! (Rotativo en Distritos como 8, 14 o 3).
+Costo Estimado: Bs 71 a Bs 100 por mascota.</li>
+                    <li>Organización Principal:
+Unidad de Zoonosis del GAMEA
+Más información aquí (Enlace Vital): Página Oficial de Facebook del Gobierno Autónomo Municipal de El Alto (Busque la convocatoria más reciente).<a href="[Link de la organización]">Más información aquí</a>.</li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-box">
+                <h3>🏥 Directorio de Veterinarias</h3>
+                <p>Encuentra un centro de atención municipal de emergencia cerca de ti.</p>
+                <ul>
+                    <li>Unidad de Zoonosis GAMEA (Gobierno Municipal de El Alto)Av. Del Policía, Zona Ciudad Satélite, El Alto</li>
+                    <li>Hospital Veterinario UPEA (Universidad Pública de El Alto)	Campus de la UPEA, Villa Esperanza o El Ingenio (Sujeto a ubicación actual de la facultad).</li>
+                </ul>
+                <p><em>Siempre ten a mano el número de tu veterinario de confianza.</em></p>
+            </div>
+        </aside>
+
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-icons">
+                <i class="fas fa-paw"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-leaf"></i>
+            </div>
+            <p class="footer-phrase">“Adopta, cuida y ama. ¡Ellos te necesitan!”</p>
+            <p class="footer-phrase">© 2025 Adopta y Cuida — Información orientativa, consulta siempre al veterinario</p>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const enlaces = document.querySelectorAll('.enlace-seccion');
+            const seccionesAnimal = document.querySelectorAll('.seccion-animal');
+
+            function mostrarSeccion(idSeccion) {
+                // Ocultar todas las secciones de animales
+                seccionesAnimal.forEach(seccion => {
+                    seccion.style.display = 'none';
+                });
+
+                // Mostrar la sección correspondiente al ID
+                const seccionAMostrar = document.getElementById(idSeccion);
+                if (seccionAMostrar) {
+                    seccionAMostrar.style.display = 'block';
+                }
+            }
+            
+            // 1. Mostrar la sección de "perros" por defecto al cargar la página
+            mostrarSeccion('perros');
+
+            // 2. Asignar el evento click a cada enlace de navegación
+            enlaces.forEach(enlace => {
+                enlace.addEventListener('click', (e) => {
+                    e.preventDefault(); 
+                    const targetId = enlace.getAttribute('data-seccion');
+                    mostrarSeccion(targetId);
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopta y Cuida</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous" />
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cabecera.css">
+    <link rel="stylesheet" href="../css/pie.css">
+    <link rel="stylesheet" href="../css/adopciones.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>🐾 Adopta y Cuida</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="adopciones.html">Adopciones</a></li>
+                <li><a href="guia de adopcion.html">Guía de<br>Adopción</a></li>
+                <li><a href="cuidado y prevencion.html">Guía de Cuidados<br>y Prevención</a></li>
+            </ul>
+            <a href="quiero adoptar.html" class="btn-header">¡SUMA TU ACCIÓN!</a>
+        </nav>
+    </header>
+    <main>
+        <h1 id="catalogo">PERROS Y GATOS EN ADOPCIÓN</h1>
+
+        <div class="selector-mascotas">
+            <button class="btn-mascota active" onclick="mostrarSeccion('perros-catalogo')">Perros 🐶</button>
+            <button class="btn-mascota" onclick="mostrarSeccion('gatos-catalogo')">Gatos 🐱</button>
+        </div>
+
+        <section class="catalogo" id="perros-catalogo">
+            <article class="mascota-card perros" 
+                data-nombre="Bob"
+                data-edad="3 años" 
+                data-raza="Mestizo (tamaño mediano)"
+                data-descripcion-larga="Bob es un perro increíblemente leal y tranquilo. Le encanta pasar las tardes al sol y es ideal para familias con niños mayores. Está esterilizado y con todas las vacunas al día. Requiere paseos moderados."
+                data-imagen="../imagenes/perro 1 bob.jpg"
+                data-refugio="Albergue Genesis - El Alto"> <img src="../imagenes/perro 1 bob.jpg" alt="Perrito Bob">
+                <h2>Bob</h2>
+                <p>Pequeño juguetón y cariñoso, ideal para un primer hogar.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card perros" 
+                data-nombre="Hulk"
+                data-edad="1 año" 
+                data-raza="Pitbull/Mestizo"
+                data-descripcion-larga="Hulk es pura energía. Necesita un dueño experimentado que pueda manejar su fuerza y le dé entrenamiento consistente. Es sociable con otros perros. Requiere un patio grande y mucha actividad física."
+                data-imagen="../imagenes/perro 2 hulk.jpg"
+                data-refugio="Chaskapatitas - Camino a Viacha"> <img src="../imagenes/perro 2 hulk.jpg" alt="Perrito Hulk">
+                <h2>Hulk</h2>
+                <p>Poderoso y lleno de energía, busca un dueño activo.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card perros" 
+                data-nombre="Thor"
+                data-edad="5 años" 
+                data-raza="Pastor Alemán"
+                data-descripcion-larga="Thor es un guardián nato. Es protector con su familia y se lleva bien con niños. Le encanta correr y jugar a buscar la pelota. Necesita un espacio seguro y mucho ejercicio mental."
+                data-imagen="../imagenes/perro 3 Thor.jpg"
+                data-refugio="Refugio Zulmita - La Paz"> <img src="../imagenes/perro 3 Thor.jpg" alt="Perrito Thor">
+                <h2>Thor</h2>
+                <p>Noble y guardián, necesita un espacio amplio.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card perros" 
+                data-nombre="Vito"
+                data-edad="8 meses" 
+                data-raza="Cocker Spaniel"
+                data-descripcion-larga="Vito es un cachorro muy juguetón y curioso. Está aprendiendo a ir al baño. Es un poco tímido al principio, pero una vez que entra en confianza, no para de dar besos. Ideal para personas mayores o parejas."
+                data-imagen="../imagenes/perro 4 vito.jpg"
+                data-refugio="Albergue Genesis - El Alto"> <img src="../imagenes/perro 4 vito.jpg" alt="Perrito Vito">
+                <h2>Vito</h2>
+                <p>Cachorro curioso, tierno y con mucho por aprender.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card perros" 
+                data-nombre="Yuko"
+                data-edad="4 años" 
+                data-raza="Husky Siberiano"
+                data-descripcion-larga="Yuko es un perro de trineo en el fondo, le encanta el frío y correr. Es muy inteligente, pero testarudo. Necesita un dueño que entienda la raza y le dé mucho trabajo y desafíos mentales. No apto para climas muy cálidos."
+                data-imagen="../imagenes/perro 5 yuko.jpg"
+                data-refugio="Chaskapatitas - Camino a Viacha"> <img src="../imagenes/perro 5 yuko.jpg" alt="Perrito Yuko">
+                <h2>Yuko</h2>
+                <p>Inteligente y ágil, ama el frío y la aventura.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card perros" 
+                data-nombre="Yeti"
+                data-edad="2 años" 
+                data-raza="Mestizo (tamaño grande)"
+                data-descripcion-larga="Yeti es un gigante gentil. Es muy paciente y se lleva bien con todos, incluyendo gatos. Fue rescatado de una mala situación, por lo que es un poco sensible a los ruidos fuertes. Es perfecto para relajarse en casa."
+                data-imagen="../imagenes/perro 6 yeti.jpg"
+                data-refugio="Refugio Zulmita - La Paz"> <img src="../imagenes/perro 6 yeti.jpg" alt="Perrito Yeti">
+                <h2>Yeti</h2>
+                <p>Gigante gentil y muy cariñoso, ideal para sofá.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card perros" 
+                data-nombre="Luna"
+                data-edad="2 años" 
+                data-raza="Border Collie"
+                data-descripcion-larga="Luna es una perra muy activa e inteligente, con un fuerte instinto de pastoreo. Necesita un dueño que le proporcione mucho ejercicio físico y mental. No es apta para apartamentos pequeños."
+                data-imagen="../imagenes/perro 7 luna.jpg"
+                data-refugio="Albergue Genesis - El Alto"> <img src="../imagenes/perro 7 luna.jpg" alt="Perrito Luna">
+                <h2>Luna</h2>
+                <p>Veloz y muy inteligente, busca trabajo y desafíos.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card perros" 
+                data-nombre="Nina"
+                data-edad="6 meses" 
+                data-raza="Fox Terrier"
+                data-descripcion-larga="Nina es una cachorra enérgica y divertida. Le encanta explorar y es muy vocal cuando juega. Necesita entrenamiento de obediencia desde el principio. Es pequeña y fácil de transportar."
+                data-imagen="../imagenes/perro 8 nina.jpg"
+                data-refugio="Chaskapatitas - Camino a Viacha"> <img src="../imagenes/perro 8 nina.jpg" alt="Perrito Nina">
+                <h2>Nina</h2>
+                <p>Pequeña y enérgica, necesita jugar todo el día.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card perros" 
+                data-nombre="Nala"
+                data-edad="1 año y medio" 
+                data-raza="Golden Retriever"
+                data-descripcion-larga="Nala es la mascota familiar perfecta. Es juguetona, paciente y dulce. Se lleva bien con todos, incluyendo otros animales. Está entrenada para pasear con correa. Es ideal para hogares con mucha gente."
+                data-imagen="../imagenes/perro 9 nala.jpg"
+                data-refugio="Refugio Zulmita - La Paz"> <img src="../imagenes/perro 9 nala.jpg" alt="Perrito Nala">
+                <h2>Nala</h2>
+                <p>La dulzura hecha perro, perfecta para la familia.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+        </section>
+
+        <section class="catalogo oculto" id="gatos-catalogo">
+            <article class="mascota-card gatos" 
+                data-nombre="Salem"
+                data-edad="4 años" 
+                data-raza="Gato Común Europeo"
+                data-descripcion-larga="Salem es un gato independiente y tranquilo. Le gusta observar el mundo desde un punto alto. Es muy limpio y solo necesita mimos en sus propios términos. Ideal para personas que trabajan mucho."
+                data-imagen="../imagenes/gato 1 salem.jpg"
+                data-refugio="Refugio Zulmita - La Paz"> <img src="../imagenes/gato 1 salem.jpg" alt="Gato Salem">
+                <h2>Salem</h2>
+                <p>Tranquilo e independiente, un compañero relajado.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card gatos" 
+                data-nombre="Chloe"
+                data-edad="2 años" 
+                data-raza="Siamés"
+                data-descripcion-larga="Chloe es muy conversadora y requiere mucha atención. Es muy sociable y busca constantemente el juego y las caricias. Es ideal para un hogar donde siempre haya alguien. Se lleva bien con perros tranquilos."
+                data-imagen="../imagenes/gato 2 Chloe.jpg"
+                data-refugio="Albergue Genesis - El Alto"> <img src="../imagenes/gato 2 Chloe.jpg" alt="Gata Chloe">
+                <h2>Chloe</h2>
+                <p>Sociable y muy habladora, necesita mimos constantes.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card gatos" 
+                data-nombre="Milo"
+                data-edad="1 año" 
+                data-raza="Mestizo atigrado"
+                data-descripcion-larga="Milo es un joven explorador. Es un poco tímido con los extraños, pero se transforma en un torbellino de ronroneos cuando está en casa. Le encantan los juguetes interactivos y los rascadores altos."
+                data-imagen="../imagenes/gato 3 Milo.jpg"
+                data-refugio="Chaskapatitas - Camino a Viacha"> <img src="../imagenes/gato 3 Milo.jpg" alt="Gato Milo">
+                <h2>Milo</h2>
+                <p>Explorador y juguetón, le encantan los rascadores.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card gatos" 
+                data-nombre="Max"
+                data-edad="5 meses" 
+                data-raza="Persa"
+                data-descripcion-larga="Max es un bebé de pelaje largo. Necesita cepillado diario y un ambiente tranquilo. Es muy dulce y pasa la mayor parte del día durmiendo o jugando suavemente. Es ideal para apartamentos."
+                data-imagen="../imagenes/gato 4 max.jpg"
+                data-refugio="Refugio Zulmita - La Paz"> <img src="../imagenes/gato 4 max.jpg" alt="Gato Max">
+                <h2>Max</h2>
+                <p>Cachorro de pelo largo, suave y muy dormilón.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card gatos" 
+                data-nombre="Kitty"
+                data-edad="7 años" 
+                data-raza="Mestiza"
+                data-descripcion-larga="Kitty es una gata adulta, muy madura y cariñosa. Lo único que pide es una manta caliente y un lugar cerca de la ventana. Es perfecta para un hogar tranquilo sin mucha actividad. Toda una dama."
+                data-imagen="../imagenes/gato 5 kitty.jpg"
+                data-refugio="Albergue Genesis - El Alto"> <img src="../imagenes/gato 5 kitty.jpg" alt="Gata Kitty">
+                <h2>Kitty</h2>
+                <p>Madura y tranquila, busca un hogar para descansar.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card gatos" 
+                data-nombre="Rayas"
+                data-edad="3 años" 
+                data-raza="Bengala"
+                data-descripcion-larga="Rayas es un gato exótico y activo. Es muy inteligente y le gusta el agua. Necesita muchos juguetes y estímulos mentales, o se aburrirá. Requiere atención experta en la raza."
+                data-imagen="../imagenes/gato 6 Rayas.jpg"
+                data-refugio="Chaskapatitas - Camino a Viacha"> <img src="../imagenes/gato 6 Rayas.jpg" alt="Gato Rayas">
+                <h2>Rayas</h2>
+                <p>Exótico y activo, necesita mucho juego e ingenio.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card gatos" 
+                data-nombre="Bills"
+                data-edad="1 año" 
+                data-raza="Esfinge"
+                data-descripcion-larga="Bills es un gato sin pelo, por lo que necesita protección contra el frío y el sol. Es increíblemente cariñoso y busca el calor humano constantemente. Ideal para personas que lo puedan abrigar y cuidar su piel."
+                data-imagen="../imagenes/gato 7 bills.jpg"
+                data-refugio="Refugio Zulmita - La Paz"> <img src="../imagenes/gato 7 bills.jpg" alt="Gato Bills">
+                <h2>Bills</h2>
+                <p>Cariñoso, necesita abrigo y cuidado constante.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card gatos" 
+                data-nombre="Fluffy"
+                data-edad="6 meses" 
+                data-raza="Angora"
+                data-descripcion-larga="Fluffy es una bola de pelos esponjosa. Es muy dulce y se lleva bien con todos. Necesita cepillado diario para evitar nudos. Es juguetona y le gusta trepar. Perfecta para un hogar con niños."
+                data-imagen="../imagenes/gato 8 fluffy.jpg"
+                data-refugio="Albergue Genesis - El Alto"> <img src="../imagenes/gato 8 fluffy.jpg" alt="Gata Fluffy">
+                <h2>Fluffy</h2>
+                <p>Dulce y esponjosa, una princesa que ama los mimos.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+            <article class="mascota-card gatos" 
+                data-nombre="Caramelo"
+                data-edad="3 años" 
+                data-raza="Fold Escocés"
+                data-descripcion-larga="Caramelo es un gato muy tranquilo con orejas dobladas, lo que le da un aspecto tierno. Es muy silencioso y prefiere pasar el tiempo observando. Es muy tolerante y bueno para el manejo veterinario."
+                data-imagen="../imagenes/gato 9 Caramelo.jpg"
+                data-refugio="Chaskapatitas - Camino a Viacha"> <img src="../imagenes/gato 9 Caramelo.jpg" alt="Gato Caramelo">
+                <h2>Caramelo</h2>
+                <p>Tímido y observador, ideal para amantes de la calma.</p>
+                <div class="adoptar">Ver más</div>
+            </article>
+        </section>
+    </main>
+    
+    <div id="modal-adoptar" class="modal oculto">
+        <div class="modal-contenido">
+            <span class="cerrar">&times;</span>
+            <img id="modal-imagen" src="" alt="Mascota seleccionada">
+            <h2 id="modal-nombre"></h2>
+            <p id="modal-info"></p>
+            <p id="modal-descripcion"></p>
+            <button id="btn-ir-formulario" class="btn-adoptar-final">¡Quiero Adoptar a [Nombre]!</button> 
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="footer-icons">
+                <i class="fas fa-paw"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-leaf"></i>
+            </div>
+            <p class="footer-phrase">“Adopta, cuida y ama. ¡Ellos te necesitan!”</p>
+            <p class="footer-phrase">© 2025 Adopta y Cuida — Información orientativa, consulta siempre al veterinario</p>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </div>
+    </footer> 
+    <script>
+        // Función para cambiar entre catálogos (Perros/Gatos)
+        function mostrarSeccion(idCatalogo) {
+            const catalogos = document.querySelectorAll('.catalogo');
+            catalogos.forEach(catalogo => {
+                catalogo.classList.add('oculto');
+            });
+            const seccionMostrar = document.getElementById(idCatalogo);
+            if (seccionMostrar) {
+                seccionMostrar.classList.remove('oculto');
+            }
+            const botones = document.querySelectorAll('.btn-mascota');
+            botones.forEach(btn => {
+                btn.classList.remove('active');
+            });
+            const botonActivo = document.querySelector(`[onclick="mostrarSeccion('${idCatalogo}')"]`);
+            if (botonActivo) {
+                botonActivo.classList.add('active');
+            }
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+            mostrarSeccion('perros-catalogo'); 
+
+            // --- LÓGICA DEL MODAL Y REDIRECCIÓN ---
+            const modal = document.getElementById('modal-adoptar');
+            const cerrarBtn = document.querySelector('.modal-contenido .cerrar');
+            const adoptarBtns = document.querySelectorAll('.mascota-card .adoptar');
+            const btnIrFormulario = document.getElementById('btn-ir-formulario');
+
+            // 1. Mostrar Modal y cargar datos de la mascota
+            adoptarBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const card = this.closest('.mascota-card');
+                    const nombre = card.dataset.nombre;
+                    const edad = card.dataset.edad;
+                    const raza = card.dataset.raza;
+                    const descripcionLarga = card.dataset.descripcionLarga;
+                    const imagenSrc = card.dataset.imagen;
+                    const refugio = card.dataset.refugio; // <--- OBTENER EL REFUGIO
+
+                    // Llenar el modal con los datos
+                    document.getElementById('modal-nombre').textContent = nombre;
+                    document.getElementById('modal-info').innerHTML = `
+                        <strong>Edad:</strong> ${edad}<br>
+                        <strong>Raza:</strong> ${raza}<br>
+                        <strong>Refugio:</strong> ${refugio} `;
+                    document.getElementById('modal-descripcion').textContent = descripcionLarga;
+                    document.getElementById('modal-imagen').src = imagenSrc;
+                    document.getElementById('modal-imagen').alt = `Foto de ${nombre}`;
+                    btnIrFormulario.textContent = `¡Quiero Adoptar a ${nombre}!`;
+                    
+                    // Almacenar el nombre de la mascota y el refugio en el botón para la redirección
+                    btnIrFormulario.dataset.mascota = nombre;
+                    btnIrFormulario.dataset.refugio = refugio; // <--- ALMACENAR EL REFUGIO
+
+                    modal.classList.remove('oculto');
+                });
+            });
+            // 2. Cerrar Modal
+            cerrarBtn.addEventListener('click', () => {
+                modal.classList.add('oculto');
+            });
+            // Cerrar al hacer clic fuera del modal
+            window.addEventListener('click', (event) => {
+                if (event.target === modal) {
+                    modal.classList.add('oculto');
+                }
+            });
+            // 3. Redirección al Formulario (quiero-adoptar.html)
+            btnIrFormulario.addEventListener('click', function() {
+                const nombreMascota = this.dataset.mascota;
+                const nombreRefugio = this.dataset.refugio; // <--- OBTENER EL REFUGIO
+                // Construye la URL con parámetros, incluyendo el refugio
+                const url = `quiero adoptar.html?accion=adoptar&mascota=${encodeURIComponent(nombreMascota)}&refugio=${encodeURIComponent(nombreRefugio)}`; 
+                // Redirige a la página del formulario
+                window.location.href = url; 
+            });
+
+        });
+    </script>
+</body>
+</html>

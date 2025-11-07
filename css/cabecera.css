@@ -1,0 +1,112 @@
+/* Variables de color */
+:root {
+  --naranja: #f9a825;
+  --verde: #4caf50;
+  --celeste: #00bcd4;
+  --blanco: #ffffff;
+}
+/* Header */
+header {
+  background: linear-gradient(90deg, var(--naranja), var(--verde), var(--celeste));
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.logo img {
+  width: 45px;
+  height: 45px;
+}
+.logo span {
+  font-size: 2.7rem;
+  font-weight: bold;
+  color: black;
+  font-family: 'Poppins', sans-serif;
+  margin-left: -1rem;
+}
+/* Navegación */
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li {
+  display: flex;
+  align-items: center; /* Centra verticalmente */
+}
+.nav-links a {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+.nav-links a:hover {
+  color: var(--naranja);
+}
+/* Botón de adopción */
+.btn-header {
+  background: var(--verde);
+  color: var(--blanco);
+  padding: 0.7rem 1.3rem;
+  border-radius: 30px;
+  margin-left: 0.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(76,175,80,0.15);
+  transition: background 0.2s, transform 0.2s;
+}
+.btn-header:hover {
+  background: var(--naranja);
+  transform: scale(1.07);
+}
+/* Responsive Header */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 1rem;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+  .nav-links a {
+    display: block;
+    padding: 0.8rem 0;
+    width: 100%;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+  }
+  .btn-header {
+    align-self: stretch;
+    text-align: center;
+    margin-top: 1rem;
+  }
+}

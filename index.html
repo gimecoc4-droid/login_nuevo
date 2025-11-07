@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adopta y Cuida</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous" />
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cabecera.css">
+    <link rel="stylesheet" href="css/pie.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>🐾 Adopta y Cuida</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pages/adopciones.html">Adopciones</a></li>
+                <li><a href="pages/guia de adopcion.html">Guía de<br>Adopción</a></li>
+                <li><a href="pages/cuidado y prevencion.html">Guía de Cuidados<br>y Prevención</a></li>
+            </ul>
+            <a href="pages/quiero adoptar.html" class="btn-header">¡SUMA TU ACCIÓN!</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="imagenes/inicio 1.jpg" alt="Foto mascota" class="hero-bg" />
+            <div class="hero-overlay">
+                <h1 class="hero-title">Bienvenido a tu comunidad de amor animal</h1>
+                <p class="hero-desc">Conectamos mascotas con hogares llenos de cariño. ¡Adopta, cuida y transforma vidas!</p>
+            </div>
+        </section>
+
+        <section class="proposito">
+            <h2>Nuestro Propósito: Transformar Vidas en El Alto</h2>
+            <p>
+                <strong>Adopta y Cuida</strong> nació de la necesidad de promover la <strong>adopción responsable</strong> y el <strong>bienestar animal</strong> en nuestra ciudad. Sabemos que El Alto presenta desafíos únicos, especialmente por su altura y clima.
+            </p>
+            <p>
+                Nuestra misión es doble: por un lado, <strong>conectar a perros, gatos y otras mascotas</strong> necesitadas con familias comprometidas. Por otro lado, proporcionar a los futuros y actuales dueños de mascotas guías <strong>específicas y detalladas</strong> sobre los cuidados y la prevención esenciales para que sus compañeros prosperen en este entorno.
+            </p>
+            <p>
+                <strong>Cada adopción es un acto de amor; cada cuidado es un compromiso de por vida.</strong> Únete a nuestra causa y sé parte de la solución.
+            </p>
+            <div class="cuidados-boton">
+                <a href="pages/adopciones.html" class="btn-cuidados">Ver Mascotas Buscando Hogar</a>
+            </div>
+        </section>
+
+        <section class="consejo-dia">
+            <h2>📌 Consejo del Día</h2>
+            <p id="consejoTexto">Cargando consejo...</p>
+        </section>
+
+        <script>
+            const consejos = [
+                "Recuerda que el agua fresca debe estar siempre disponible para tu mascota.",
+                "Los paseos diarios no solo ejercitan, también fortalecen el vínculo con tu perro.",
+                "Los gatos necesitan rascadores para cuidar sus uñas y liberar estrés.",
+                "Las aves disfrutan de juguetes colgantes y compañía diaria.",
+                "Evita sobrealimentar a los peces: menos es más para su salud.",
+                "La esterilización previene enfermedades y ayuda a controlar la población animal.",
+                "Dedica tiempo a jugar con tu mascota: su bienestar emocional depende de ti."
+            ];
+        
+            const consejoAleatorio = consejos[Math.floor(Math.random() * consejos.length)];
+            document.getElementById("consejoTexto").textContent = consejoAleatorio;
+        </script>
+
+        <section class="cuidados">
+            <h2>Descubre cómo cuidarlos</h2>
+            <div class="cards">
+        
+                <div class="card">
+                    <img src="imagenes/perros.jpg" alt="Perros" />
+                    <h3>🐶 Perros</h3>
+                    <p>
+                        Nutrición precisa, paseos diarios y mucho amor. 
+                        Recuerda vacunas, chequeos y cepillado constante.
+                    </p>
+                </div>
+        
+                <div class="card">
+                    <img src="imagenes/gatos.jpg" alt="Gatos" />
+                    <h3>🐱 Gatos</h3>
+                    <p>
+                        Ambiente seguro, arenero impecable y comida balanceada. 
+                        Necesitan afecto, juego y atención veterinaria.
+                    </p>
+                </div>
+        
+                <div class="card">
+                    <img src="imagenes/aves.jpg" alt="Aves" />
+                    <h3>🦜 Aves</h3>
+                    <p>
+                        Jaula amplia, dieta variada y limpieza diaria. 
+                        Son sociales; evita el aislamiento y dales luz natural.
+                    </p>
+                </div>
+        
+                <div class="card">
+                    <img src="imagenes/peces.jpg" alt="Peces" />
+                    <h3>🐠 Peces</h3>
+                    <p>
+                        Agua limpia y estable, acuario del tamaño correcto. 
+                        Alimentación mínima y una temperatura adecuada es vital.
+                    </p>
+                </div>
+            </div>
+        
+            <div class="cuidados-boton">
+                <a href="pages/cuidado y prevencion.html" class="btn-cuidados">Ver guía completa de cuidados</a>
+            </div>
+        </section>
+        </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-icons">
+                <i class="fas fa-paw"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-leaf"></i>
+            </div>
+            <p class="footer-phrase">“Adopta, cuida y ama. ¡Ellos te necesitan!”</p>
+            <p class="footer-phrase">© 2025 Adopta y Cuida — Información orientativa, consulta siempre al veterinario</p>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

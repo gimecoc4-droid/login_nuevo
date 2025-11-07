@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiero Adoptar | Adopta y Cuida</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous" />
+    
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cabecera.css">
+    <link rel="stylesheet" href="../css/pie.css">
+    <link rel="stylesheet" href="../css/quiero adoptar.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>🐾 Adopta y Cuida</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="adopciones.html">Adopciones</a></li>
+                <li><a href="guia de adopcion.html">Guía de<br>Adopción</a></li>
+                <li><a href="cuidado y prevencion.html">Guía de Cuidados<br>y Prevención</a></li>
+            </ul>
+            <a href="quiero adoptar.html" class="btn-header">¡SUMA TU ACCION!</a>
+        </nav>
+    </header>
+
+<main>
+        <section class="page-hero">
+            <h1 id="titulo-principal">¡Tu Acto de Amor Comienza Aquí!</h1>
+            <p>Selecciona cómo quieres transformar una vida: **adoptando**, **donando**, o **voluntariando**.</p>
+        </section>
+
+        <section class="action-form-section">
+            <h2>Elige tu Acción</h2>
+            
+            <form id="mainForm" class="action-form">
+                
+                <!-- CAMPOS OCULTOS PARA RECIBIR DATOS DEL CATÁLOGO -->
+                <input type="hidden" id="mascota_nombre" name="mascota_nombre" value="">
+                <input type="hidden" id="refugio_nombre" name="refugio_nombre" value="">
+
+                <div class="form-group select-group">
+                    <label for="actionType">Quiero:</label>
+                    <select id="actionType" name="actionType" required>
+                        <option value="">-- Selecciona una opción --</option>
+                        <option value="adoptar">Adoptar una mascota</option>
+                        <option value="donar">Realizar una donación</option>
+                        <option value="voluntario">Ser voluntario/a</option>
+                    </select>
+                </div>
+                
+                <!-- NUEVO CAMPO DE SELECCIÓN DE REFUGIO -->
+                <div class="form-group select-group" id="refugioSelectContainer">
+                    <label for="refugioManualSelect">Refugio de Contacto:</label>
+                    <select id="refugioManualSelect" name="refugioManualSelect" required>
+                        <option value="">-- Selecciona un refugio --</option>
+                        <option value="Albergue Genesis - El Alto">Albergue Genesis - El Alto</option>
+                        <option value="Chaskapatitas - Camino a Viacha">Chaskapatitas - Camino a Viacha</option>
+                        <option value="Refugio Zulmita - La Paz">Refugio Zulmita - La Paz</option>
+                    </select>
+                </div>
+                
+                <!-- Este div se llena con la info de la mascota (si aplica) o campos específicos -->
+                <div id="dynamicFields">
+                </div>
+
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="telefono">Teléfono / WhatsApp:</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje (Opcional):</label>
+                    <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Solicitud</button>
+            </form>
+        </section>
+
+        <!-- Sección Refugios (sin cambios en el contenido, mantenidos para referencia) -->
+        <section class="refugios-section">
+            <h2>📍 Refugios y Puntos de Contacto</h2>
+            <p class="section-desc">Acércate a nuestros centros asociados para conocer a los animales o dejar tu donación.</p>
+            
+            <div class="refugio-cards">
+                <div class="refugio-card">
+                    <h3>"Albergue Genesis" - El Alto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>Dirección: Zona Senkata, Calle Los Álamos N° 1045.</p>
+                    <p><i class="fas fa-clock"></i>Horario: Lunes a Sábado, 10:00 - 16:00.</p>
+                    <p><i class="fas fa-phone"></i>Contacto: 698-45678 (WhatsApp)</p>
+                    <a href="https://maps.app.goo.gl/9d1nsaUU4VSdBhgs6" target="_blank" class="btn-mapa">Ver en Mapa</a>
+                </div>
+
+                <div class="refugio-card">
+                    <h3>"Chaskapatitas" - Camino a Viacha</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>Dirección: Zona Mariscal Santa Cruz, Av. Montenegro N° 1200.</p>
+                    <p><i class="fas fa-clock"></i>Horario: Martes a Viernes, 14:00 - 18:00.</p>
+                    <p><i class="fas fa-phone"></i>Contacto: 6517-7057</p>
+                    <a href="https://maps.app.goo.gl/GDHZ76HLWqrJ3GcVA" target="_blank" class="btn-mapa">Ver en Mapa</a>
+                </div>
+                
+                <div class="refugio-card">
+                    <h3>"Refugio Zulmita" - La Paz</h3>
+                    <p><i class="fas fa-map-marker-alt"></i>Dirección: Bajo Llojeta, Calle 12 N° 488.</p>
+                    <p><i class="fas fa-clock"></i>Horario: Martes a Viernes, 14:00 - 18:00.</p>
+                    <p><i class="fas fa-phone"></i>Contacto: 79171062 - 78974022</p>
+                    <a href="https://maps.app.goo.gl/s7y7h4hQ5VeCKNzK6" target="_blank" class="btn-mapa">Ver en Mapa</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (Mantenido) -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-icons">
+                <i class="fas fa-paw"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-leaf"></i>
+            </div>
+            <p class="footer-phrase">“Adopta, cuida y ama. ¡Ellos te necesitan!”</p>
+            <p class="footer-phrase">© 2025 Adopta y Cuida — Información orientativa, consulta siempre al veterinario</p>
+            <div class="footer-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../javascript/quiero adoptar.js"></script>
+    <script>
+        // Script de la Cabecera (Necesario para el menú hamburguesa)
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuToggle = document.querySelector('.menu-toggle');
+            const navLinks = document.querySelector('.nav-links');
+
+            menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('open');
+                navLinks.classList.toggle('open');
+                
+                // Evitar el desplazamiento del cuerpo cuando el menú está abierto
+                if (navLinks.classList.contains('open')) {
+                    document.body.style.overflow = 'hidden';
+                } else {
+                    document.body.style.overflow = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

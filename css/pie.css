@@ -1,0 +1,108 @@
+/* Footer */
+footer {
+  background: linear-gradient(90deg, var(--celeste), var(--verde));
+  color: var(--blanco);
+  padding: 2rem 1rem;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+/* Contenedor principal */
+.footer-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 15px;
+  padding: 1rem;
+}
+/* Íconos */
+.footer-icons {
+  font-size: 1.8rem;
+  color: var(--blanco);
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+.footer-icons i {
+  transition: transform 0.3s;
+  background-color: rgba(255,255,255,0.1);
+  padding: 0.5rem;
+  border-radius: 50%;
+}
+.footer-icons i:hover {
+  transform: scale(1.2);
+  background-color: rgba(255,255,255,0.2);
+}
+/* Frases */
+.footer-phrase {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.4;
+}
+.footer-phrase:nth-of-type(2) {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+/* Enlaces */
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
+.footer-links a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  background-color: rgba(255,255,255,0.1);
+  transition: background 0.3s, color 0.3s;
+}
+.footer-links a:hover {
+  background-color: var(--naranja);
+  color: var(--blanco);
+}
+/* Responsive */
+@media (max-width: 600px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .footer-icons {
+    gap: 1rem;
+  }
+  .footer-phrase {
+    font-size: 0.95rem;
+  }
+}
+.footer-links a {
+  color: var(--blanco);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+.footer-links a:hover {
+  color: var(--naranja);
+}
+/* Responsive */
+@media (max-width: 600px) {
+  .footer-links {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .footer-icons {
+    gap: 1rem;
+  }
+
+  .footer-phrase {
+    font-size: 0.95rem;
+  }
+}
